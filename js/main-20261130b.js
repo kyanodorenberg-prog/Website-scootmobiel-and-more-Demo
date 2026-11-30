@@ -162,7 +162,7 @@ function initForms() {
 }
 
 /* ---------- Header / footer (gedeeld) ---------- */
-const LOGO = `<a href="index.html" class="logo" aria-label="Scootmobiel & More, home"><img src="img/logo.png" alt="Scootmobiel & More"></a>`;
+const LOGO = `<a href="index.html" class="logo" aria-label="Scootmobiel & More, home"><img src="img/logo-scootmobiel-and-more.png" alt="Scootmobiel & More"></a>`;
 
 function chrome() {
   const here = location.pathname.split("/").pop() || "index.html";
